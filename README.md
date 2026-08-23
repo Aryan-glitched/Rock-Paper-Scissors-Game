@@ -4,7 +4,7 @@ A classic, interactive Rock-Paper-Scissors game built using HTML, CSS, and JavaS
 
 ## 🚀 Live Demo
 
-[Play Rock-Paper-Scissors Live](https://aryan-glitched.github.io/rock-paper-scissors/)
+[Play Rock-Paper-Scissors Live]([https://aryan-glitched.github.io/rock-paper-scissors/](https://aryan-glitched.github.io/Rock-Paper-Scissors-Game/))
 
 ## Features
 
